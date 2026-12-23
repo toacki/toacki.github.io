@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="A clean, terminal-inspired webpage.">
+  <title>Terminal — local session</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="terminal" id="terminal" aria-label="Terminal window">
+      <div class="terminal-titlebar">
+        <div class="window-controls" aria-label="Window controls">
+          <span class="control control-close"></span>
+          <span class="control control-minimize"></span>
+          <span class="control control-maximize"></span>
+        </div>
+        <div class="window-title"><span class="title-icon">⌘</span> dev — zsh — 80×24</div>
+        <button class="more-button" type="button" aria-label="More terminal options">•••</button>
+      </div>
+      <div class="terminal-body">
+        <div class="terminal-session-label"><span class="tiny-status"></span> SESSION STARTED <span class="label-time">TODAY, 09:41 AM</span></div>
+        <div class="terminal-history" id="terminal-history" aria-live="polite">
+        <div class="output-block">
+          <p class="line"><span class="prompt-symbol">➜</span> <span class="path">~</span> <span class="command">neofetch</span></p>
+          <div class="neofetch">
+            <pre class="ascii" aria-label="ASCII art logo">       .---.
+      /     \
+      \.@-@./
+      /`\_/`\
+     //  _  \\
+    | \     )|_
+   /`\_`>  &lt;_/ \
+   \__/'---'\__/</pre>
+            <div class="system-info">
+              <div class="info-heading">guest<span>@</span>workstation</div>
+              <div class="info-rule">----------------------</div>
+              <div><span class="info-key">OS</span> <span class="info-value">Studio Linux 6.8.2</span></div>
+              <div><span class="info-key">Host</span> <span class="info-value">Creative Workspace</span></div>
+              <div><span class="info-key">Kernel</span> <span class="info-value">6.8.2-arch1-1</span></div>
+              <div><span class="info-key">Uptime</span> <span class="info-value">2 hours, 14 mins</span></div>
+              <div><span class="info-key">Shell</span> <span class="info-value">zsh 5.9</span></div>
+              <div><span class="info-key">Resolution</span> <span class="info-value">2560 × 1440</span></div>
+              <div class="swatches" aria-label="Terminal color palette"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="output-block second-output">
+          <p class="line"><span class="prompt-symbol">➜</span> <span class="path">~/projects</span> <span class="command">ls -la</span></p>
+          <div class="file-list">
+            <span class="file-permission">drwxr-xr-x</span><span class="file-owner">guest</span><span class="file-name folder">design-system/</span>
+            <span class="file-permission">drwxr-xr-x</span><span class="file-owner">guest</span><span class="file-name folder">playground/</span>
+            <span class="file-permission">-rw-r--r--</span><span class="file-owner">guest</span><span class="file-name">README.md</span>
+          </div>
+        </div>
+        </div>
+        <form class="line input-line" id="terminal-form" autocomplete="off">
+          <label class="prompt-symbol" for="terminal-input">➜</label>
+          <span class="path">~/projects</span>
+          <input id="terminal-input" class="terminal-input" type="text" aria-label="Enter a terminal command" spellcheck="false" autocapitalize="off" autofocus>
+        </form>
+      </div>
+      <footer class="terminal-footer"><span><span class="footer-dot"></span> zsh</span><span>UTF-8</span><span>⌘ K <span class="footer-muted">COMMAND PALETTE</span></span></footer>
+    </section>
+
+    <footer class="page-footer">
+      <span>BUILT FOR THE CURIOUS.</span>
+      <span class="footer-center"><span class="footer-star">✳</span> TAKE YOUR TIME</span>
+      <span>© 2026 TERM STUDIO</span>
+    </footer>
+  </main>
+  <script src="terminal.js"></script>
+</body>
+</html>
